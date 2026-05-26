@@ -1,0 +1,14 @@
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\bin\Debug\net9.0\Hien-thi-cac-loai-hinh.exe
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\bin\Debug\net9.0\Hien-thi-cac-loai-hinh.deps.json
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\bin\Debug\net9.0\Hien-thi-cac-loai-hinh.runtimeconfig.json
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\bin\Debug\net9.0\Hien-thi-cac-loai-hinh.dll
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\bin\Debug\net9.0\Hien-thi-cac-loai-hinh.pdb
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\obj\Debug\net9.0\Hien-thi-cac-loai-hinh.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\obj\Debug\net9.0\Hien-thi-cac-loai-hinh.AssemblyInfoInputs.cache
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\obj\Debug\net9.0\Hien-thi-cac-loai-hinh.AssemblyInfo.cs
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\obj\Debug\net9.0\Hien-thi-cac-loai-hinh.csproj.CoreCompileInputs.cache
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\obj\Debug\net9.0\Hien-thi-cac-loai-hinh.dll
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\obj\Debug\net9.0\refint\Hien-thi-cac-loai-hinh.dll
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\obj\Debug\net9.0\Hien-thi-cac-loai-hinh.pdb
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\obj\Debug\net9.0\Hien-thi-cac-loai-hinh.genruntimeconfig.cache
+C:\Users\nguye\RiderProjects\Hien-thi-cac-loai-hinh\Hien-thi-cac-loai-hinh\obj\Debug\net9.0\ref\Hien-thi-cac-loai-hinh.dll
